@@ -1,0 +1,10 @@
+# Versions printed by the notebook in the original run that produced the thesis results
+# Python 3.13 (Google Colab)
+pandas==2.2.3
+numpy==2.1.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+shap==0.52.0
+matplotlib==3.10.0
+seaborn        # version not recorded in the original run; any recent 0.13.x works
+jupyter
