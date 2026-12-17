@@ -28,8 +28,8 @@ requirements.txt                   library versions used for the reported result
 
 **Option B - local**
 ```bash
-git clone https://github.com/bright52/<REPO_NAME>.git
-cd <REPO_NAME>
+git clone https://github.com/bright52/<Final-Thesis>.git
+cd <Final-Thesis>
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 # place data/Train_data.csv, then:
